@@ -1,0 +1,37 @@
+[
+  {
+    "item_id": "M001",
+    "name": "Garden Salad",
+    "category": "Starter",
+    "price": "6.50",
+    "availability": true
+  },
+  {
+    "item_id": "M002",
+    "name": "Tomato Pasta",
+    "category": "Main",
+    "price": "12.00",
+    "availability": true
+  },
+  {
+    "item_id": "M003",
+    "name": "LEMON SOUP",
+    "category": "SOUPS",
+    "price": "4.25",
+    "availability": true
+  },
+  {
+    "item_id": "M004",
+    "name": "Mushroom Soup",
+    "category": "Starter",
+    "price": "7.00",
+    "availability": false
+  },
+  {
+    "item_id": "20",
+    "name": "Biriyani",
+    "category": "Food",
+    "price": "350",
+    "availability": true
+  }
+]

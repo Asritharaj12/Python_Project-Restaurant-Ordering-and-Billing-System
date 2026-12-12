@@ -1,0 +1,47 @@
+[
+  {
+    "order_id": "DEMO1001",
+    "completed_at": "2026-12-05T10:26:00",
+    "takeaway": false,
+    "table_number": 2,
+    "items": [
+      {
+        "menu_item_id": "M001",
+        "name": "Garden Salad",
+        "quantity": 2,
+        "item_price": "6.50",
+        "line_total": "13.00"
+      }
+    ],
+    "subtotal": "13.00",
+    "tax_rate": "8.0",
+    "tax_amount": "1.04",
+    "total": "14.04"
+  },
+  {
+    "order_id": "DEMO1002",
+    "completed_at": "2026-12-05T10:26:00",
+    "takeaway": true,
+    "table_number": null,
+    "items": [
+      {
+        "menu_item_id": "M002",
+        "name": "Tomato Pasta",
+        "quantity": 1,
+        "item_price": "12.00",
+        "line_total": "12.00"
+      },
+      {
+        "menu_item_id": "M003",
+        "name": "Lemon Tart",
+        "quantity": 1,
+        "item_price": "5.25",
+        "line_total": "5.25"
+      }
+    ],
+    "subtotal": "17.25",
+    "tax_rate": "8.0",
+    "tax_amount": "1.38",
+    "total": "18.63"
+  }
+]
